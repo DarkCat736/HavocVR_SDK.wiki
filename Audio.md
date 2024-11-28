@@ -1,6 +1,6 @@
 Sounds are added to spawnable objects using the `ObjectAudioManager.cs` script. This script should be attached to the GameObject on your spawnable that has the colliders used for detecting when a sound should be played.
 
-
+<br>
 The script takes three inputs:
 
 **audioSource** - The AudioSource component on your spawnable object.
