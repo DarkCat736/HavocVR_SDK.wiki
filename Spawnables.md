@@ -1,0 +1,1 @@
+This section will guide you on how to create custom spawnables. Spawnables are objects that the player interacts with using their hands. This section **_does not_** cover how to make weapons.
